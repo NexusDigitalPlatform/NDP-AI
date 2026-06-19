@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap");
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  background: #ffffff;
+  color: #5c1c00;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgba(255, 80, 1, 0.18);
+}
+
+.nq-scroll::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+.nq-scroll::-webkit-scrollbar-thumb {
+  background: #e7e1da;
+  border-radius: 999px;
+  border: 3px solid #ffffff;
+}
+.nq-scroll::-webkit-scrollbar-thumb:hover {
+  background: #d8cfc6;
+}
+.nq-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #e7e1da transparent;
+}
+
+textarea {
+  font-family: inherit;
+}
+
+input,
+textarea,
+button {
+  font-family: inherit;
+}
+
+/* hover utilities translated from the design's style-hover attributes */
+.h-newsession:hover {
+  background: #fff5ee !important;
+  border-color: #ffa770 !important;
+}
+.h-rowhist:hover {
+  background: #f1efeb !important;
+}
+.h-menuitem:hover {
+  background: #f3f1ed !important;
+}
+.h-useraccount:hover {
+  background: #f1efeb !important;
+}
+.h-expert:hover {
+  background: #f7f7f7 !important;
+  border-color: #d8d2cb !important;
+}
+.h-source:hover {
+  border-color: #ffc8a3 !important;
+  background: #fffaf6 !important;
+}
+.h-chip-accent:hover {
+  background: #fff0e3 !important;
+  border-color: #ffc8a3 !important;
+}
+.h-chip:hover {
+  background: #f7f7f7 !important;
+}
+.h-primary:hover {
+  background: #e64600 !important;
+}
+.h-iconbtn:hover {
+  background: #f3f1ed !important;
+  color: #5c1c00 !important;
+}
+.h-ghostbtn:hover {
+  background: #f7f7f7 !important;
+  color: #5c1c00 !important;
+}
+.h-soft:hover {
+  background: #f7f7f7 !important;
+}
+.h-jdih:hover {
+  background: #fff0e3 !important;
+  border-color: #ffa770 !important;
+}
+.h-dashed:hover {
+  background: #faf8f5 !important;
+  border-color: #bcae9f !important;
+}
+.h-danger:hover {
+  background: #fdf1ef !important;
+}
+.h-outline-accent:hover {
+  background: #fff0e3 !important;
+}
+.h-composerbtn:hover {
+  background: #f3f1ed !important;
+  color: #5c1c00 !important;
+}
+.h-logoutbtn:hover {
+  background: #eceae6 !important;
+}
+.h-case:hover {
+  border-color: #ffc8a3 !important;
+  box-shadow: 0 4px 14px -8px rgba(92, 28, 0, 0.25) !important;
+}
